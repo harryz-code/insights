@@ -1,0 +1,123 @@
+{
+ "base": "https://raw.githubusercontent.com/harryz-code/insights/main/charts/2026-12/",
+ "timezone_note": "dueAt in America/Los_Angeles; Dec = -08:00",
+ "channels": {
+  "x": "6b1531715ead0a865d2ff8ab",
+  "threads": "6b1531495ead0a865d2ff7c6",
+  "instagram": "6b1531275ead0a865d2ff702"
+ },
+ "organization": "6b152a1ab6e912eb83503639",
+ "posts": [
+  {
+   "n": 32,
+   "slug": "32-spacex-valuation-history",
+   "due": "2026-12-22T04:30:00-08:00",
+   "title": "SpaceX was valued at $350B two years ago. Now: $2.0T.",
+   "text": "SpaceX was valued at $350B in a December 2024 share sale. On Dec 14 the stock market put it at $2.0T. Not quite like for like: since February that includes xAI, merged in at $250B, and Cursor, bought with about $60B of stock.",
+   "tags": "#dataviz #spacex #ipo #investing #stocks",
+   "alt": "Column chart of SpaceX's valuation over time, spaced by date. Dec 2018 $30.5B, Feb 2020 $36B, Feb 2021 $74B, Oct 2021 $100B, May 2022 $127B, Dec 2023 about $180B, Dec 2024 $350B, Jul 2025 $400B, Dec 2025 $800B, xAI merger Feb 2026 $1.25T, IPO Jun 2026 $1.77T. The latest column, $2.0T on Dec 14, 2026, is highlighted in orange.",
+   "music": "Confident minimal electronic, 110-120 BPM, building",
+   "image": "https://raw.githubusercontent.com/harryz-code/insights/main/charts/2026-12/32-spacex-valuation-history.jpg",
+   "ig_text": "SpaceX was valued at $350B in a December 2024 share sale. On Dec 14 the stock market put it at $2.0T. Not quite like for like: since February that includes xAI, merged in at $250B, and Cursor, bought with about $60B of stock.\n\n#dataviz #spacex #ipo #investing #stocks"
+  },
+  {
+   "n": 33,
+   "slug": "33-spacex-since-ipo",
+   "due": "2026-12-22T15:30:00-08:00",
+   "title": "Bought SpaceX at the IPO? Up 9%. Bought four days later? Down 27%.",
+   "text": "SpaceX listed at $135 in June. It closed at a record $201.80 four days later and at $146.95 on Dec 14. IPO buyers are up 9%. Anyone who bought at the record close is down 27%. The low was $108.27 on Aug 5.",
+   "tags": "#dataviz #spacex #stocks #ipo #investing",
+   "alt": "Line chart of SpaceX's closing share price from June to December 2026 with a dashed line at the $135 IPO price. It jumps to a record $201.80 on Jun 16, falls to a low of $108.27 on Aug 5, then moves between about $135 and $151. The latest close, $146.95 on Dec 14, is an orange dot: up 8.9% from the IPO price and down 27.2% from the record.",
+   "music": "Tense then steady lo-fi, mid-tempo",
+   "image": "https://raw.githubusercontent.com/harryz-code/insights/main/charts/2026-12/33-spacex-since-ipo.jpg",
+   "ig_text": "SpaceX listed at $135 in June. It closed at a record $201.80 four days later and at $146.95 on Dec 14. IPO buyers are up 9%. Anyone who bought at the record close is down 27%. The low was $108.27 on Aug 5.\n\n#dataviz #spacex #stocks #ipo #investing"
+  },
+  {
+   "n": 34,
+   "slug": "34-spacex-tesla-merger-math",
+   "due": "2026-12-23T04:30:00-08:00",
+   "title": "SpaceX + Tesla would have been the world's No. 2 company",
+   "text": "SpaceX and Tesla ended merger talks on Dec 7 after failing to agree on price. Added together they're worth $3.47T, more than Alphabet ($3.18T) and behind only Apple ($4.76T). That's simple arithmetic, not what a merged company would fetch.",
+   "tags": "#dataviz #spacex #tesla #elonmusk #stocks",
+   "alt": "Ranked bar chart of market values on Dec 15, 2026 for the 14 companies worth $1T or more, plus SpaceX and Tesla added together. Apple $4.76T, SpaceX plus Tesla $3.47T in orange, Alphabet $3.18T, Microsoft $3.14T, Nvidia $2.86T, Amazon $2.71T, SpaceX $2.03T, Anthropic $1.73T, Saudi Aramco $1.68T, Meta $1.68T, Broadcom $1.67T, TSMC $1.65T, Tesla $1.45T, Eli Lilly $1.20T, Berkshire Hathaway $1.18T.",
+   "music": "Upbeat cinematic, playful",
+   "image": "https://raw.githubusercontent.com/harryz-code/insights/main/charts/2026-12/34-spacex-tesla-merger-math.jpg",
+   "ig_text": "SpaceX and Tesla ended merger talks on Dec 7 after failing to agree on price. Added together they're worth $3.47T, more than Alphabet ($3.18T) and behind only Apple ($4.76T). That's simple arithmetic, not what a merged company would fetch.\n\n#dataviz #spacex #tesla #elonmusk #stocks"
+  },
+  {
+   "n": 35,
+   "slug": "35-starlink-users-vs-arpu",
+   "due": "2026-12-23T15:30:00-08:00",
+   "title": "Starlink has 6x the users it had in 2023. Each pays 30% less.",
+   "text": "Starlink had 2.3M consumer subscribers at the end of 2023 and about 14M by the end of September. Over the same stretch, average revenue per user fell from $99 a month to $69.",
+   "tags": "#dataviz #starlink #spacex #internet #satellites",
+   "alt": "Two bar charts. Top: Starlink consumer subscribers, 2.3 million at end of 2023, 4.4 million in 2024, 8.9 million in 2025 and about 14 million at Sep 30, 2026. Bottom: average revenue per user per month, $99 in 2023, $91 in 2024, $81 in 2025 and $69 in Q3 2026, highlighted in orange.",
+   "music": "Calm lo-fi, 80-90 BPM",
+   "image": "https://raw.githubusercontent.com/harryz-code/insights/main/charts/2026-12/35-starlink-users-vs-arpu.jpg",
+   "ig_text": "Starlink had 2.3M consumer subscribers at the end of 2023 and about 14M by the end of September. Over the same stretch, average revenue per user fell from $99 a month to $69.\n\n#dataviz #starlink #spacex #internet #satellites"
+  },
+  {
+   "n": 36,
+   "slug": "36-spacex-revenue-guidance",
+   "due": "2026-12-24T04:30:00-08:00",
+   "title": "SpaceX expects 7x the revenue in Q1 2027 that it had a year earlier",
+   "text": "SpaceX's CFO guided $33B to $37B of revenue for Q1 2027. Q1 2026 brought in $4.70B, so that's 7.0x to 7.9x a year earlier. Q3 2026 came in at $14.58B, with most of the growth from its AI unit.",
+   "tags": "#dataviz #spacex #ai #earnings #investing",
+   "alt": "Column chart of SpaceX quarterly revenue: Q3 2025 $5.58B, Q4 2025 $4.96B, Q1 2026 $4.70B, Q2 2026 $7.81B, Q3 2026 $14.58B, Q4 2026 not yet reported. Q1 2027 guidance of $33B to $37B is an orange column with the range hatched at the top.",
+   "music": "Driving synth, 120+ BPM, rising",
+   "image": "https://raw.githubusercontent.com/harryz-code/insights/main/charts/2026-12/36-spacex-revenue-guidance.jpg",
+   "ig_text": "SpaceX's CFO guided $33B to $37B of revenue for Q1 2027. Q1 2026 brought in $4.70B, so that's 7.0x to 7.9x a year earlier. Q3 2026 came in at $14.58B, with most of the growth from its AI unit.\n\n#dataviz #spacex #ai #earnings #investing"
+  },
+  {
+   "n": 37,
+   "slug": "37-recap-spacex",
+   "due": "2026-12-24T09:30:00-08:00",
+   "title": "SpaceX in nine charts (recap)",
+   "recap": true,
+   "text": "SpaceX in nine charts: its AI unit now outsells Starlink, the stock sits 9% above its IPO price, and it expects 7x the revenue in Q1 2027 that it had a year earlier. The whole series in one place.",
+   "tags": "#dataviz #spacex #starlink #ai #investing",
+   "alt": "Cover slide titled SpaceX in nine charts, listing the nine chart titles of the series.",
+   "music": "Upbeat indie electronic",
+   "carousel": [
+    "37-recap-spacex-cover",
+    "03-spacex-ai-vs-starlink",
+    "29-spacex-launches",
+    "30-spacex-q3-flow",
+    "31-spacex-capex",
+    "32-spacex-valuation-history",
+    "33-spacex-since-ipo",
+    "34-spacex-tesla-merger-math",
+    "35-starlink-users-vs-arpu",
+    "36-spacex-revenue-guidance"
+   ],
+   "video": "37-recap-spacex.mp4",
+   "note": "X gets the video; Instagram and Threads get the 10-image carousel (reuse each chart post alt text).",
+   "image": "https://raw.githubusercontent.com/harryz-code/insights/main/charts/2026-12/37-recap-spacex-cover.jpg",
+   "ig_text": "SpaceX in nine charts: its AI unit now outsells Starlink, the stock sits 9% above its IPO price, and it expects 7x the revenue in Q1 2027 that it had a year earlier. The whole series in one place.\n\n#dataviz #spacex #starlink #ai #investing"
+  },
+  {
+   "n": 38,
+   "slug": "38-stanford-returns",
+   "due": "2026-12-24T15:30:00-08:00",
+   "title": "Stanford's endowment made 31.7%, double the median college",
+   "text": "Stanford's Merged Pool returned 31.7% in the year to June 30, double the 15.5% median for US college endowments. Over ten years it averaged 12.5% a year against 9.9%. Those returns come before the new 8% endowment tax.",
+   "tags": "#dataviz #stanford #endowment #investing #highered",
+   "alt": "Grouped bar chart of investment returns to Jun 30, 2026. Last year: Stanford 31.7% in orange, median US college endowment 15.5%, 70/30 stocks and bonds 17.8%. Past 5 years per year: Stanford 10.3%, median 7.2%, 70/30 7.4%. Past 10 years per year: Stanford 12.5%, median 9.9%, 70/30 9.3%.",
+   "music": "Warm piano, calm",
+   "image": "https://raw.githubusercontent.com/harryz-code/insights/main/charts/2026-12/38-stanford-returns.jpg",
+   "ig_text": "Stanford's Merged Pool returned 31.7% in the year to June 30, double the 15.5% median for US college endowments. Over ten years it averaged 12.5% a year against 9.9%. Those returns come before the new 8% endowment tax.\n\n#dataviz #stanford #endowment #investing #highered"
+  },
+  {
+   "n": 39,
+   "slug": "39-stanford-budget",
+   "due": "2026-12-25T04:30:00-08:00",
+   "title": "Stanford brings in twice as much from patient care as from students",
+   "text": "Stanford's $10.3B budget gets about $2.7B from health care services and about $1.3B from students. The endowment adds about $2.1B and sponsored research $1.6B. Its two hospitals' own budgets aren't counted.",
+   "tags": "#dataviz #stanford #highered #university #budget",
+   "alt": "Horizontal bar chart of Stanford's 2025-26 budget revenue by source: health care services $2.7B in orange, endowment income $2.1B, sponsored research $1.6B, students $1.3B, expendable gifts $0.7B, SLAC national lab $0.7B, other income $0.7B, other investment income $0.4B.",
+   "music": "Soft jazzy lo-fi",
+   "image": "https://raw.githubusercontent.com/harryz-code/insights/main/charts/2026-12/39-stanford-budget.jpg",
+   "ig_text": "Stanford's $10.3B budget gets about $2.7B from health care services and about $1.3B from students. The endowment adds about $2.1B and sponsored research $1.6B. Its two hospitals' own budgets aren't counted.\n\n#dataviz #stanford #highered #university #budget"
+  }
+ ]
+}
