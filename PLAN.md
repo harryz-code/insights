@@ -11,8 +11,8 @@ Order: Anthropic, Harvard, Nvidia, SpaceX, Stanford, DeepSeek. Then research pic
 1. **Anthropic**: Dec 6 to Dec 11, 10 posts, done. Recap ("Anthropic in seven charts"): Dec 14, 12:30pm ET.
 2. **Harvard**: endowment returns Dec 14 am, money flow Dec 14 pm, donor share Dec 15 am, private equity Dec 15 pm, endowment tax Dec 16 am. Recap Dec 16, 12:30pm ET.
 3. **Nvidia**: Dec 16 pm to Dec 19 pm (7 posts). Recap Dec 20, 12:30pm ET.
-4. **SpaceX (deep dive, Harry wants more):** drafted: AI vs Starlink (Dec 20 am), launches per month (Dec 20 pm), Q3 flow (Dec 21 am), AI capex per $1 of revenue (Dec 21 pm). Add more from Dec 22 am (aim for 4 to 7 more, a full story). Ideas: Starlink subscribers and ARPU, price-to-sales vs the $1T club, launch mass share vs China, Starship cost and cadence, SpaceX vs Tesla, IPO size and float, xAI merger economics, valuation history by round. Avoid another segment-revenue chart. Then a SpaceX recap.
-5. **Stanford (deep dive, Harry wants more):** after SpaceX. Endowment size, returns and asset mix, budget flow, endowment tax, startups and founders (Stanford-founded companies' combined value), research funding, vs Harvard and peers.
+4. **SpaceX (deep dive, 9 charts):** AI vs Starlink (Dec 20 am), launches per month (Dec 20 pm), Q3 flow (Dec 21 am), AI capex per $1 (Dec 21 pm), valuation history (Dec 22 am), stock since IPO (Dec 22 pm), SpaceX + Tesla merger math (Dec 23 am), Starlink users vs ARPU (Dec 23 pm), Q1 2027 revenue guidance (Dec 24 am). Recap "SpaceX in nine charts" Dec 24, 12:30pm ET.
+5. **Stanford (deep dive, Harry wants more):** started Dec 24 pm: returns vs median (Dec 24 pm), budget sources (Dec 25 am). Still to do from Dec 26 (1 a day): endowment size vs peers, asset mix, endowment tax, startups and founders (Stanford-founded companies' combined value), research funding, vs Harvard.
 6. **DeepSeek (deep dive, Harry's pick Dec 14):** after Stanford. Cover: its latest private round and valuation, sales/revenue, the expected 2027 IPO, open source vs closed source (prices, performance, downloads), the US vs China AI race (models, compute, chips, investment). Primary sources only; flag anything that can't be confirmed (DeepSeek discloses little).
 - Ideas / requests:
   - Use the proven formats often (skill reference proven-formats.md): income-statement flows, $1T club rankings, sector then-vs-now, valuation rankings, market-cap bubbles.
@@ -28,8 +28,10 @@ Order: Anthropic, Harvard, Nvidia, SpaceX, Stanford, DeepSeek. Then research pic
 | Dec 19 | Nvidia data center | IG only: $1T club price-to-sales | Nvidia expected profit |
 | Dec 20 | SpaceX AI vs Starlink | Nvidia recap | SpaceX launches |
 | Dec 21 | SpaceX Q3 flow | IG only: Harvard vs 8 schools | SpaceX capex |
-| Dec 22 | SpaceX (new) | IG only: Harvard vs companies | SpaceX (new) |
-| Dec 23 to 24 | SpaceX / Stanford (new) | recap if a series ends | SpaceX / Stanford (new) |
+| Dec 22 | SpaceX valuation history | IG only: Harvard vs companies | SpaceX since IPO |
+| Dec 23 | SpaceX + Tesla merger math | | Starlink users vs ARPU |
+| Dec 24 | SpaceX revenue guidance | SpaceX recap | Stanford returns |
+| Dec 25 | Stanford budget sources | | |
 Scheduled on Dec 14: X and Threads through Dec 17 pm; Instagram through Dec 17 am. The rest are dated drafts the next runs promote.
 
 ## Log
@@ -43,7 +45,9 @@ Scheduled on Dec 14: X and Threads through Dec 17 pm; Instagram through Dec 17 a
 | Dec 16-19 | Nvidia | profit vs stock; Q3 flow; chip bubbles; $2.7T lost; since ChatGPT; data center 28x; expected profit per $100 | first 3 scheduled, rest dated drafts |
 | Dec 20 12:30pm | Nvidia recap | cover + 7 charts carousel; 25s video | dated draft |
 | Dec 20-21 | SpaceX | AI vs Starlink; launches per month; Q3 flow; AI capex | dated drafts; more to make (deep dive) |
-| after SpaceX | Stanford | deep dive | planned |
+| Dec 22-24 | SpaceX | valuation history; since IPO; SpaceX + Tesla merger math; Starlink users vs ARPU; Q1 2027 guidance | made Dec 16 run, on GitHub; NOT in Buffer yet (connector on wrong account), payloads in repo queue/2026-12-16-run.json |
+| Dec 24 12:30pm | SpaceX recap | cover + 9 charts carousel (IG, Threads); 25s video (X; TikTok/Shorts by hand) | same as above |
+| Dec 24 pm-Dec 25 am | Stanford | returns vs median; budget sources | same as above; more Stanford from Dec 26 |
 | after Stanford | DeepSeek | round, revenue, 2027 IPO, open vs closed, US vs China | planned |
 
 ## Learnings
@@ -68,3 +72,7 @@ Scheduled on Dec 14: X and Threads through Dec 17 pm; Instagram through Dec 17 a
 - Record-close conflict: Crowdfund Insider says Nvidia's record close was $238.90 on Oct 5; the Dec 9 run used $239.24 on Oct 6 (Crypto Briefing). Say "early-October record" when precision doesn't matter.
 - gilbarbara/logos has Samsung, Micron, AMD and Intel; no TI, Applied Materials, Lam or KLA. Tesla's lockup has unreadable small text at phone size: use an icon + wordmark version when a browser run is available.
 - Picking companies by today's size flatters "since X" growth charts (survivorship): say so in the footnote.
+- Dec 16 run: the Buffer connector was re-authorized on Dec 15 into a new, empty Buffer account (harry.zhang.life@gmail.com), so the napkin org returned 403. Check get_account's organization ID first in every run; if it isn't 6b152a1ab6e912eb83503639, tell Harry at once. Keep each run's post payloads in the repo (queue/) so a later run can create them.
+- The 13 rule vs real prices: SpaceX's IPO price is $135. Kept it (it's the fact the chart is about) and flagged it; round other values honestly instead ($3.135T to $3.14T, 13.6M to about 14M).
+- Reviewer catch: don't put an unsourced framing in a footnote ("holds most of the endowment"); Stanford's $61.5B Merged Pool (Jun 30) and $40.8B endowment (Aug 31) measure different things.
+- Some web pages (CompaniesMarketCap revenue pages, Tesla pages) were refused in unattended runs; a $1T club P/S chart needs a revenue source that loads, or reuse the format with market cap only.
