@@ -48,6 +48,7 @@ Scheduled on Dec 14: X and Threads through Dec 17 pm; Instagram through Dec 17 a
 | Dec 22-24 | SpaceX | valuation history; since IPO; SpaceX + Tesla merger math; Starlink users vs ARPU; Q1 2027 guidance | made Dec 16 run, on GitHub; NOT in Buffer yet (connector on wrong account), payloads in repo queue/2026-12-16-run.json |
 | Dec 24 12:30pm | SpaceX recap | cover + 9 charts carousel (IG, Threads); 25s video (X; TikTok/Shorts by hand) | same as above |
 | Dec 24 pm-Dec 25 am | Stanford | returns vs median; budget sources | same as above; more Stanford from Dec 26 |
+| Dec 16 12-hour check | (all channels) | nothing scheduled: Buffer still on the wrong account; Harry re-notified. First gaps: IG Dec 17 12:30pm ET, all channels Dec 18 7:30am ET | blocked until Buffer is reconnected; next run creates and schedules from queue/2026-12-16-run.json |
 | after Stanford | DeepSeek | round, revenue, 2027 IPO, open vs closed, US vs China | planned |
 
 ## Learnings
