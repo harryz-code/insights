@@ -1,0 +1,110 @@
+{
+ "base": "https://raw.githubusercontent.com/harryz-code/insights/main/charts/2026-12/",
+ "timezone_note": "dueAt in America/Los_Angeles; Dec = -08:00",
+ "channels": {
+  "x": "6b1531715ead0a865d2ff8ab",
+  "threads": "6b1531495ead0a865d2ff7c6",
+  "instagram": "6b1531275ead0a865d2ff702"
+ },
+ "organization": "6b152a1ab6e912eb83503639",
+ "posts": [
+  {
+   "n": 40,
+   "slug": "40-stanford-per-student",
+   "due": "2026-12-26T04:30:00-08:00",
+   "title": "Stanford is as rich as Harvard per student. Princeton beats both.",
+   "text": "Per student, Stanford's endowment is about as big as Harvard's: $2.1M each in fiscal 2024, with Stanford ahead by about $1,400. Princeton is far ahead of both at $3.8M per student, and Yale is next at $2.7M.",
+   "tags": "#dataviz #stanford #harvard #highered #endowment",
+   "alt": "Horizontal bar chart of university endowment per full-time student in fiscal 2024: Princeton $3.8M, Yale $2.7M, Stanford $2.1M in orange, Harvard $2.1M, MIT $2.1M, Notre Dame $1.4M. A bracket notes Stanford is ahead of Harvard by about $1,400.",
+   "music": "Light, playful piano pop, mid-tempo",
+   "image": "https://raw.githubusercontent.com/harryz-code/insights/main/charts/2026-12/40-stanford-per-student.jpg",
+   "ig_text": "Per student, Stanford's endowment is about as big as Harvard's: $2.1M each in fiscal 2024, with Stanford ahead by about $1,400. Princeton is far ahead of both at $3.8M per student, and Yale is next at $2.7M.\n\n#dataviz #stanford #harvard #highered #endowment"
+  },
+  {
+   "n": 41,
+   "slug": "41-stanford-payout-per-student",
+   "due": "2026-12-27T04:30:00-08:00",
+   "title": "Stanford's endowment pays out $111K per student, 1.7x full tuition",
+   "text": "Stanford's endowment paid $1.95B into operations in fiscal 2025. That's $111K per student, 1.7x full undergraduate tuition ($65K) and over twice Stanford's net student income per student ($48K). Most of it is restricted by purpose.",
+   "tags": "#dataviz #stanford #college #tuition #endowment",
+   "alt": "Column chart of per-student amounts at Stanford in fiscal 2025: net student income after aid $48K, undergraduate tuition $65K, and endowment payout into operations $111K in orange.",
+   "music": "Confident minimal electronic, 110-120 BPM",
+   "image": "https://raw.githubusercontent.com/harryz-code/insights/main/charts/2026-12/41-stanford-payout-per-student.jpg",
+   "ig_text": "Stanford's endowment paid $1.95B into operations in fiscal 2025. That's $111K per student, 1.7x full undergraduate tuition ($65K) and over twice Stanford's net student income per student ($48K). Most of it is restricted by purpose.\n\n#dataviz #stanford #college #tuition #endowment"
+  },
+  {
+   "n": 42,
+   "slug": "42-stanford-dollar",
+   "due": "2026-12-28T04:30:00-08:00",
+   "title": "Counting hospitals, students bring in 4¢ of every Stanford dollar",
+   "text": "Stanford took in $19.4B in fiscal 2025, counting its two hospitals. Patient care brought in 62 cents of every dollar. Students brought in 4 cents. The endowment and research each added about 12.",
+   "tags": "#dataviz #stanford #highered #healthcare #university",
+   "alt": "Stacked column showing one dollar of Stanford's fiscal 2025 operating revenue of $19.4B including its hospitals: patient care 62 cents ($12.1B), endowment and other investments 12 cents ($2.4B), sponsored research 12 cents ($2.3B), gifts and other income 9 cents ($1.7B), and students 4 cents ($0.8B) in orange.",
+   "music": "Calm lo-fi beat",
+   "image": "https://raw.githubusercontent.com/harryz-code/insights/main/charts/2026-12/42-stanford-dollar.jpg",
+   "ig_text": "Stanford took in $19.4B in fiscal 2025, counting its two hospitals. Patient care brought in 62 cents of every dollar. Students brought in 4 cents. The endowment and research each added about 12.\n\n#dataviz #stanford #highered #healthcare #university"
+  },
+  {
+   "n": 43,
+   "slug": "43-stanford-research",
+   "due": "2026-12-29T04:30:00-08:00",
+   "title": "In 2025, one lab brought in most of Stanford's research growth",
+   "text": "Stanford's research revenue rose $124M in fiscal 2025, to $2.3B. Funding for SLAC, the Energy Department lab Stanford runs, rose $121M. Stanford says the rest fell $4M, partly because 2024 had a one-time $51M FEMA payment.",
+   "tags": "#dataviz #stanford #research #science #highered",
+   "alt": "Column chart of Stanford's sponsored research revenue by fiscal year: 2021 $1.7B, 2022 $1.8B, 2023 $2.0B, 2024 $2.2B, 2025 $2.3B. The 2025 increase over 2024 is highlighted in orange, labeled SLAC up $121M, rest of Stanford down $4M.",
+   "music": "Curious, steady electronic, about 100 BPM",
+   "image": "https://raw.githubusercontent.com/harryz-code/insights/main/charts/2026-12/43-stanford-research.jpg",
+   "ig_text": "Stanford's research revenue rose $124M in fiscal 2025, to $2.3B. Funding for SLAC, the Energy Department lab Stanford runs, rose $121M. Stanford says the rest fell $4M, partly because 2024 had a one-time $51M FEMA payment.\n\n#dataviz #stanford #research #science #highered"
+  },
+  {
+   "n": 44,
+   "slug": "44-stanford-endowment-tax",
+   "due": "2026-12-30T04:30:00-08:00",
+   "title": "Stanford's endowment tax will be almost twice its budget cut",
+   "text": "Stanford expects the new 8% endowment tax to cost about $250M a year from fiscal 2027, up from a 1.4% rate. That's almost twice the $140M it cut from its 2025-26 budget. Yale expects about $350M and Harvard about $300M.",
+   "tags": "#dataviz #stanford #endowment #tax #highered",
+   "alt": "Horizontal bar chart of estimated yearly endowment tax from fiscal 2027: Yale about $350M, Harvard about $300M, Stanford about $250M in orange, MIT about $200M. A dashed line at $140M marks Stanford's 2025-26 budget cut.",
+   "music": "Serious, low-key cinematic pulse",
+   "image": "https://raw.githubusercontent.com/harryz-code/insights/main/charts/2026-12/44-stanford-endowment-tax.jpg",
+   "ig_text": "Stanford expects the new 8% endowment tax to cost about $250M a year from fiscal 2027, up from a 1.4% rate. That's almost twice the $140M it cut from its 2025-26 budget. Yale expects about $350M and Harvard about $300M.\n\n#dataviz #stanford #endowment #tax #highered"
+  },
+  {
+   "n": 45,
+   "slug": "45-stanford-vs-harvard",
+   "due": "2026-12-31T04:30:00-08:00",
+   "title": "Stanford beat Harvard's return in fiscal 2026. Harvard is still bigger.",
+   "text": "In the year to June 2026, Stanford's main investment pool returned 31.7% vs 27.1% for Harvard's endowment. Harvard is still bigger: nearly $68B vs $61.5B. Not quite like for like: Stanford's pool holds more than its endowment.",
+   "tags": "#dataviz #stanford #harvard #endowment #investing",
+   "alt": "Paired bar chart comparing Stanford and Harvard. Investment return in the year to June 30, 2026: Stanford 31.7% in orange, Harvard 27.1%. Money invested: Stanford $61.5B, Harvard nearly $68B. Estimated yearly endowment tax from 2027: Stanford about $250M, Harvard about $300M.",
+   "music": "Upbeat indie rock, about 120 BPM",
+   "image": "https://raw.githubusercontent.com/harryz-code/insights/main/charts/2026-12/45-stanford-vs-harvard.jpg",
+   "ig_text": "In the year to June 2026, Stanford's main investment pool returned 31.7% vs 27.1% for Harvard's endowment. Harvard is still bigger: nearly $68B vs $61.5B. Not quite like for like: Stanford's pool holds more than its endowment.\n\n#dataviz #stanford #harvard #endowment #investing"
+  },
+  {
+   "n": 46,
+   "slug": "46-recap-stanford",
+   "due": "2026-12-31T09:30:00-08:00",
+   "title": "Stanford in eight charts (recap)",
+   "recap": true,
+   "text": "Stanford in eight charts: a 31.7% year for its investments, $111K of endowment payout per student, 4 cents of every dollar from students once you count the hospitals, and a $250M-a-year tax bill.",
+   "tags": "#dataviz #stanford #highered #endowment #university",
+   "alt": "Cover slide titled Stanford in eight charts, listing the eight chart titles of the series.",
+   "music": "Warm upbeat indie electronic",
+   "carousel": [
+    "46-recap-stanford-cover",
+    "38-stanford-returns",
+    "39-stanford-budget",
+    "40-stanford-per-student",
+    "41-stanford-payout-per-student",
+    "42-stanford-dollar",
+    "43-stanford-research",
+    "44-stanford-endowment-tax",
+    "45-stanford-vs-harvard"
+   ],
+   "video": "46-recap-stanford.mp4",
+   "note": "X gets the video; Instagram and Threads get the 9-image carousel (reuse each chart post alt text).",
+   "image": "https://raw.githubusercontent.com/harryz-code/insights/main/charts/2026-12/46-recap-stanford-cover.jpg",
+   "ig_text": "Stanford in eight charts: a 31.7% year for its investments, $111K of endowment payout per student, 4 cents of every dollar from students once you count the hospitals, and a $250M-a-year tax bill.\n\n#dataviz #stanford #highered #endowment #university"
+  }
+ ]
+}
