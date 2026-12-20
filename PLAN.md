@@ -12,7 +12,7 @@ Order: Anthropic, Harvard, Nvidia, SpaceX, Stanford, DeepSeek. Then research pic
 2. **Harvard**: endowment returns Dec 14 am, money flow Dec 14 pm, donor share Dec 15 am, private equity Dec 15 pm, endowment tax Dec 16 am. Recap Dec 16, 12:30pm ET.
 3. **Nvidia**: Dec 16 pm to Dec 19 pm (7 posts). Recap Dec 20, 12:30pm ET.
 4. **SpaceX (deep dive, 9 charts):** AI vs Starlink (Dec 20 am), launches per month (Dec 20 pm), Q3 flow (Dec 21 am), AI capex per $1 (Dec 21 pm), valuation history (Dec 22 am), stock since IPO (Dec 22 pm), SpaceX + Tesla merger math (Dec 23 am), Starlink users vs ARPU (Dec 23 pm), Q1 2027 revenue guidance (Dec 24 am). Recap "SpaceX in nine charts" Dec 24, 12:30pm ET.
-5. **Stanford (deep dive, Harry wants more):** started Dec 24 pm: returns vs median (Dec 24 pm), budget sources (Dec 25 am). Still to do from Dec 26 (1 a day): endowment size vs peers, asset mix, endowment tax, startups and founders (Stanford-founded companies' combined value), research funding, vs Harvard.
+5. **Stanford (deep dive, Harry wants more):** started Dec 24 pm: returns vs median (Dec 24 pm), budget sources (Dec 25 am). Made Dec 20 for Dec 26-31: per student vs peers (Dec 26), payout per student (Dec 27), revenue per dollar incl. hospitals (Dec 28), research/SLAC (Dec 29), endowment tax (Dec 30), vs Harvard (Dec 31 am), recap "Stanford in eight charts" Dec 31 12:30pm. Still open: startups and founders (Stanford-founded companies' combined value; needs market caps) and asset mix (only PE 38% public). Next run: decide whether to add these before DeepSeek or move on.
 6. **DeepSeek (deep dive, Harry's pick Dec 14):** after Stanford. Cover: its latest private round and valuation, sales/revenue, the expected 2027 IPO, open source vs closed source (prices, performance, downloads), the US vs China AI race (models, compute, chips, investment). Primary sources only; flag anything that can't be confirmed (DeepSeek discloses little).
 - Ideas / requests:
   - Use the proven formats often (skill reference proven-formats.md): income-statement flows, $1T club rankings, sector then-vs-now, valuation rankings, market-cap bubbles.
@@ -49,7 +49,10 @@ Scheduled on Dec 14: X and Threads through Dec 17 pm; Instagram through Dec 17 a
 | Dec 24 12:30pm | SpaceX recap | cover + 9 charts carousel (IG, Threads); 25s video (X; TikTok/Shorts by hand) | same as above |
 | Dec 24 pm-Dec 25 am | Stanford | returns vs median; budget sources | same as above; more Stanford from Dec 26 |
 | Dec 16 12-hour check | (all channels) | nothing scheduled: Buffer still on the wrong account; Harry re-notified. First gaps: IG Dec 17 12:30pm ET, all channels Dec 18 7:30am ET | blocked until Buffer is reconnected; next run creates and schedules from queue/2026-12-16-run.json |
-| after Stanford | DeepSeek | round, revenue, 2027 IPO, open vs closed, US vs China | planned |
+| Dec 20 run | (all channels) | Buffer still on the wrong account (harry.zhang.life@gmail.com, empty org; napkin org 403). Nothing posted since Dec 17; Dec 18-19 slots missed. Harry notified at once | blocked until Buffer is reconnected |
+| Dec 26-31 | Stanford | per student (as rich as Harvard, Princeton beats both); payout $111K per student, 1.7x tuition; 4 cents of every dollar from students (incl. hospitals); SLAC drove most 2025 research growth; endowment tax ~$250M, almost twice the budget cut; beat Harvard's return, Harvard still bigger | made Dec 20, on GitHub (40-45); NOT in Buffer; payloads in repo queue/2026-12-20-run.json |
+| Dec 31 12:30pm | Stanford recap | cover + 8 charts carousel (IG, Threads); 24s video (X; TikTok/Shorts by hand) | same as above |
+| from Jan 1 | DeepSeek | round, revenue, 2027 IPO, open vs closed, US vs China | planned (unless founders/asset-mix Stanford charts are added first) |
 
 ## Learnings
 - Reviewer caught "13 other software companies" in an approved chart: check every title, deck, label and caption for 13.
@@ -77,3 +80,8 @@ Scheduled on Dec 14: X and Threads through Dec 17 pm; Instagram through Dec 17 a
 - The 13 rule vs real prices: SpaceX's IPO price is $135. Kept it (it's the fact the chart is about) and flagged it; round other values honestly instead ($3.135T to $3.14T, 13.6M to about 14M).
 - Reviewer catch: don't put an unsourced framing in a footnote ("holds most of the endowment"); Stanford's $61.5B Merged Pool (Jun 30) and $40.8B endowment (Aug 31) measure different things.
 - Some web pages (CompaniesMarketCap revenue pages, Tesla pages) were refused in unattended runs; a $1T club P/S chart needs a revenue source that loads, or reuse the format with market cap only.
+- Dec 20 run: in unattended runs, any site not fetched before triggers a permission prompt nobody answers (CompaniesMarketCap, stockanalysis, Boston Globe, Yale News, Harvard Gazette all blocked). Pages fetched in earlier runs still load. Market-cap charts (founders' companies) need a live session or Harry pre-approving those hosts.
+- Stanford's annual financial report (bondholder-information.stanford.edu, FY2025 PDF) is the best single source: sponsored research history, SLAC split, endowment payout, enrollment, consolidated revenue by source, excise tax liabilities.
+- The 13 rule bit again: Harvard's per-student endowment ($2,133,974) and FY2023 research ($2,013M) both contain 13. Round to $2.1M / $2.0B and say "about $1,400 apart".
+- Reviewer catches: don't call a pool's return "the endowment" when the pool holds non-endowment money; "out-earned" reads as dollars when it's a % return; a per-student payout title shouldn't imply the money goes to students; a pale orange row band counts as a second orange element.
+- Two charts in one series with different scopes (university budget vs consolidated with hospitals) read as contradictory in a recap: put the scope in the title ("Counting hospitals, ...").
