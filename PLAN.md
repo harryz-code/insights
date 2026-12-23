@@ -2,7 +2,7 @@
 
 **Cadence (restarted Dec 14):** 2 charts a day (7:30am and 6:30pm ET) through Dec 24, 2026. From Dec 25: 1 a day at 7:30am ET.
 Same chart on X, Instagram and Threads. Each series has one **star**. Research deep and use as many charts as the story deserves (7 is a baseline, not a cap). Each series starts in the slot after the previous one ends.
-Series recap: after a series' last chart, a recap carousel + short video at 12:30pm ET (same day if the series ends with a 7:30am post; next day if it ends with a 6:30pm post).
+**No series recaps (Harry, Dec 23: not a fan).** Don't make recap carousels or videos, and skip any recap already in queue/ payloads (SpaceX, Stanford, DeepSeek recaps). The 12:30pm ET slot is not used.
 **Instagram catch-up (Harry, Dec 14):** six IG posts failed Dec 9 to 12 (lost authorization). They re-post on Instagram only at 12:30pm ET on days without a recap, Dec 15 to Dec 22. X and Threads don't repeat them.
 Runs: every morning at 8:31 Shanghai (daily since Dec 23, Harry's call; before that Sundays and Wednesdays). Each run fills the next open slots as Buffer drafts, sends Harry a review message, and **schedules the drafts itself if he hasn't replied within 12 hours** (Harry, Dec 14). Every run also promotes dated drafts to scheduled as earlier posts go out. Buffer free plan: max 10 scheduled per channel.
 
