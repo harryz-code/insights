@@ -7,7 +7,7 @@ Same chart on X, Instagram and Threads. Each series has one **star**. Research d
 Runs: every morning at 8:31 Shanghai (daily since Dec 23, Harry's call; before that Sundays and Wednesdays). Each run fills the next open slots as Buffer drafts, sends Harry a review message, and **schedules the drafts itself if he hasn't replied within 12 hours** (Harry, Dec 14). Every run also promotes dated drafts to scheduled as earlier posts go out. Buffer free plan: max 10 scheduled per channel.
 
 ## Harry's picks (edit this section; the run reads it first)
-Order: Anthropic, Harvard, Nvidia, SpaceX, Stanford, DeepSeek. Then research picks the star.
+Order: Anthropic, Harvard, Nvidia, SpaceX, then **DeepSeek next** (moved ahead of Stanford Dec 23: Harry wants open vs closed source soon, and the IPO filing is due by Feb 6), then Stanford. Then research picks the star.
 1. **Anthropic**: Dec 6 to Dec 11, 10 posts, done. Recap ("Anthropic in seven charts"): Dec 14, 12:30pm ET.
 2. **Harvard**: endowment returns Dec 14 am, money flow Dec 14 pm, donor share Dec 15 am, private equity Dec 15 pm, endowment tax Dec 16 am. Recap Dec 16, 12:30pm ET.
 3. **Nvidia**: Dec 16 pm to Dec 19 pm (7 posts). Recap Dec 20, 12:30pm ET.
@@ -15,6 +15,8 @@ Order: Anthropic, Harvard, Nvidia, SpaceX, Stanford, DeepSeek. Then research pic
 5. **Stanford (deep dive, Harry wants more):** started Dec 24 pm: returns vs median (Dec 24 pm), budget sources (Dec 25 am). Made Dec 20 for Dec 26-31: per student vs peers (Dec 26), payout per student (Dec 27), revenue per dollar incl. hospitals (Dec 28), research/SLAC (Dec 29), endowment tax (Dec 30), vs Harvard (Dec 31 am), recap "Stanford in eight charts" Dec 31 12:30pm. Still open: startups and founders (Stanford-founded companies' combined value; needs market caps) and asset mix (only PE 38% public). Next run: decide whether to add these before DeepSeek or move on.
 6. **DeepSeek (deep dive, Harry's pick Dec 14):** after Stanford. Cover: its latest private round and valuation, sales/revenue, the expected 2027 IPO, open source vs closed source (prices, performance, downloads), the US vs China AI race (models, compute, chips, investment). Primary sources only; flag anything that can't be confirmed (DeepSeek discloses little). Made Dec 23 (7 charts + recap, nominal Jan 1-7). Stanford founders/asset-mix charts skipped (market-cap sites blocked in unattended runs).
 - Ideas / requests:
+  - Harry, Dec 23: people love comparison charts that put things into perspective (X is bigger than Y + Z combined, X lost more than Y is worth, per-person or per-dollar framings). Lean on them in every series.
+  - Open source vs closed source: Harry wants it soon. Ship it inside DeepSeek; if the DeepSeek set lacks a clear open-vs-closed comparison (price per task, benchmark gap over time, downloads), add one.
   - Anthropic "who got rich" (Harry, Dec 23; seen on LinkedIn): founders, early backers, funds and staff made rich by the IPO. Add our own spin and more data, rebuilt from primary sources (never the LinkedIn post's figures). Harry wants real photos of the people: Claude doesn't put photos of real people into charts, so build it with names, roles and company/fund logos, leave the photo circles for Harry to fill by hand, and keep it as a draft for him (never auto-schedule this one).
   - Use the proven formats often (skill reference proven-formats.md): income-statement flows, $1T club rankings, sector then-vs-now, valuation rankings, market-cap bubbles.
 
