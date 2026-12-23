@@ -1,0 +1,121 @@
+{
+ "base": "https://raw.githubusercontent.com/harryz-code/insights/main/charts/2026-12/",
+ "timezone_note": "dueAt in America/Los_Angeles; Jan = -08:00. Dates are nominal (after Stanford recap Dec 31); re-plan once Buffer is reconnected, since Dec 18 onward was missed.",
+ "channels": {
+  "x": "6b1531715ead0a865d2ff8ab",
+  "threads": "6b1531495ead0a865d2ff7c6",
+  "instagram": "6b1531275ead0a865d2ff702"
+ },
+ "organization": "6b152a1ab6e912eb83503639",
+ "posts": [
+  {
+   "n": 47,
+   "slug": "47-deepseek-ipo-target",
+   "due": "2027-01-01T04:30:00-08:00",
+   "title": "DeepSeek wants to go public at almost 5x its June price",
+   "text": "DeepSeek is weighing a Shanghai IPO at about $250B, Reuters reports, with a filing by Feb 6. That's almost 5x the $52.6B its first outside round valued it at in June. A second round in October put it near $90B.",
+   "tags": "#dataviz #deepseek #ipo #ai #china",
+   "alt": "Column chart of DeepSeek's valuation on a time axis: $10B in April 2026 funding talks, $52.6B in its June first round, about $90B in its October round, and about $250B as its reported IPO target for mid-2027, highlighted in orange. A dashed line marks today.",
+   "music": "Confident minimal electronic, 110 to 120 BPM, building",
+   "image": "https://raw.githubusercontent.com/harryz-code/insights/main/charts/2026-12/47-deepseek-ipo-target.jpg",
+   "ig_text": "DeepSeek is weighing a Shanghai IPO at about $250B, Reuters reports, with a filing by Feb 6. That's almost 5x the $52.6B its first outside round valued it at in June. A second round in October put it near $90B.\n\n#dataviz #deepseek #ipo #ai #china"
+  },
+  {
+   "n": 48,
+   "slug": "48-deepseek-vs-us-labs",
+   "due": "2027-01-02T04:30:00-08:00",
+   "title": "Even at $250B, DeepSeek would be worth an eighth of Anthropic",
+   "text": "Even at its reported $250B IPO target, DeepSeek would be worth about an eighth of Anthropic, which closed Dec 21 at $1.98T. OpenAI is raising at $1.25T. Not like for like: Anthropic is listed, OpenAI's is a round price, DeepSeek's an IPO target.",
+   "tags": "#dataviz #deepseek #anthropic #openai #ai",
+   "alt": "Horizontal bar chart of AI lab valuations: Anthropic market cap $1.98T on Dec 21, OpenAI $1.25T in its current round, DeepSeek about $250B as its reported IPO target in orange, and DeepSeek about $90B in its October round.",
+   "music": "Cool, steady electronic with a slow build",
+   "image": "https://raw.githubusercontent.com/harryz-code/insights/main/charts/2026-12/48-deepseek-vs-us-labs.jpg",
+   "ig_text": "Even at its reported $250B IPO target, DeepSeek would be worth about an eighth of Anthropic, which closed Dec 21 at $1.98T. OpenAI is raising at $1.25T. Not like for like: Anthropic is listed, OpenAI's is a round price, DeepSeek's an IPO target.\n\n#dataviz #deepseek #anthropic #openai #ai"
+  },
+  {
+   "n": 49,
+   "slug": "49-deepseek-revenue-run-rate",
+   "due": "2027-01-03T04:30:00-08:00",
+   "title": "DeepSeek raised its prices. Its revenue pace doubled in a month.",
+   "text": "DeepSeek raised its API prices 2.3x to 4.5x on Aug 16. Its estimated revenue run rate went from $500M in August to $1B in September, and its founder told investors no customers left. At the end of 2025 it was $12M.",
+   "tags": "#dataviz #deepseek #ai #startups #pricing",
+   "alt": "Line chart of DeepSeek's estimated annualized revenue run rate: $12M at the end of 2025, $450M in July 2026, $500M in August and $1B in September, the last point in orange. A dashed vertical line marks Aug 16, when API prices rose 2.3x to 4.5x.",
+   "music": "Upbeat house, 120 to 125 BPM",
+   "image": "https://raw.githubusercontent.com/harryz-code/insights/main/charts/2026-12/49-deepseek-revenue-run-rate.jpg",
+   "ig_text": "DeepSeek raised its API prices 2.3x to 4.5x on Aug 16. Its estimated revenue run rate went from $500M in August to $1B in September, and its founder told investors no customers left. At the end of 2025 it was $12M.\n\n#dataviz #deepseek #ai #startups #pricing"
+  },
+  {
+   "n": 50,
+   "slug": "50-deepseek-price-to-sales",
+   "due": "2027-01-04T04:30:00-08:00",
+   "title": "DeepSeek's IPO target is 250x its sales. Anthropic trades at 45x.",
+   "text": "At its reported $250B IPO target, DeepSeek would be valued at 250x its estimated $1B revenue run rate. Anthropic, at $1.98T, trades at about 45x its 2026 revenue pace. In DeepSeek's favor: its run rate doubled in a month.",
+   "tags": "#dataviz #deepseek #anthropic #investing #ipo",
+   "alt": "Horizontal bar chart of valuation divided by annualized revenue: DeepSeek at its IPO target 250x in orange, DeepSeek at its October round 90x, and Anthropic at its Dec 21 market cap 45x, its 2026 revenue pace.",
+   "music": "Tense, minimal piano with a low pulse",
+   "image": "https://raw.githubusercontent.com/harryz-code/insights/main/charts/2026-12/50-deepseek-price-to-sales.jpg",
+   "ig_text": "At its reported $250B IPO target, DeepSeek would be valued at 250x its estimated $1B revenue run rate. Anthropic, at $1.98T, trades at about 45x its 2026 revenue pace. In DeepSeek's favor: its run rate doubled in a month.\n\n#dataviz #deepseek #anthropic #investing #ipo"
+  },
+  {
+   "n": 51,
+   "slug": "51-deepseek-cost-per-task",
+   "due": "2027-01-05T04:30:00-08:00",
+   "title": "In July, the same AI task cost 2 cents on DeepSeek, $2.75 on Claude",
+   "text": "Artificial Analysis ran the same standardized task on DeepSeek's V4 Flash for about 2 cents and on Claude Fable 5 for $2.75. Not like for like: Flash is DeepSeek's cheap model. DeepSeek has since raised its prices 2.3x to 4.5x.",
+   "tags": "#dataviz #deepseek #claude #ai #llm",
+   "alt": "Column chart of the cost to run one standardized task, July 2026: Claude Fable 5 $2.75 and DeepSeek V4 Flash 2 cents, a barely visible orange bar, about 140 times cheaper.",
+   "music": "Playful lo-fi beat, light and bouncy",
+   "image": "https://raw.githubusercontent.com/harryz-code/insights/main/charts/2026-12/51-deepseek-cost-per-task.jpg",
+   "ig_text": "Artificial Analysis ran the same standardized task on DeepSeek's V4 Flash for about 2 cents and on Claude Fable 5 for $2.75. Not like for like: Flash is DeepSeek's cheap model. DeepSeek has since raised its prices 2.3x to 4.5x.\n\n#dataviz #deepseek #claude #ai #llm"
+  },
+  {
+   "n": 52,
+   "slug": "52-deepseek-r1-lag",
+   "due": "2027-01-06T04:30:00-08:00",
+   "title": "DeepSeek's R1 topped the App Store while four months behind",
+   "text": "DeepSeek-R1 became the top free iPhone app in the US in January 2025 while about four months behind the best closed model. Kimi K3.1 Pro came out in November just 2.1 months behind. Amazon's Ergo, in December: 5.7 months.",
+   "tags": "#dataviz #deepseek #opensource #ai #llm",
+   "alt": "Horizontal bar chart of how many months the best closed model was ahead when each open-weight model was released: Amazon Ergo 5.7, DeepSeek-R1 4.3 in orange, Kimi K3 3.1, Llama 3.1 405B 2.3, Kimi K3.1 Pro 2.1.",
+   "music": "Calm lo-fi with a reflective feel",
+   "image": "https://raw.githubusercontent.com/harryz-code/insights/main/charts/2026-12/52-deepseek-r1-lag.jpg",
+   "ig_text": "DeepSeek-R1 became the top free iPhone app in the US in January 2025 while about four months behind the best closed model. Kimi K3.1 Pro came out in November just 2.1 months behind. Amazon's Ergo, in December: 5.7 months.\n\n#dataviz #deepseek #opensource #ai #llm"
+  },
+  {
+   "n": 53,
+   "slug": "53-us-china-money-vs-models",
+   "due": "2027-01-07T04:30:00-08:00",
+   "title": "The US had 23x China's private AI money, and a 39-point model lead",
+   "text": "The US put $285.9B of private money into AI in 2025, China $12.4B. Yet in March the best US model led China's best on LMArena by 39 points, 1,503 to 1,464, about a 56% win rate. China's total leaves out state funds.",
+   "tags": "#dataviz #ai #china #deepseek #tech",
+   "alt": "Two column charts. Private AI investment in 2025: United States $285.9B, China $12.4B. Top model LMArena score in March 2026: United States 1,503 (Claude Opus 4.6), China 1,464 (ByteDance Dola-Seed-2.0-Preview) in orange, 39 points apart.",
+   "music": "Cinematic, tense strings with a steady beat",
+   "image": "https://raw.githubusercontent.com/harryz-code/insights/main/charts/2026-12/53-us-china-money-vs-models.jpg",
+   "ig_text": "The US put $285.9B of private money into AI in 2025, China $12.4B. Yet in March the best US model led China's best on LMArena by 39 points, 1,503 to 1,464, about a 56% win rate. China's total leaves out state funds.\n\n#dataviz #ai #china #deepseek #tech"
+  },
+  {
+   "n": 54,
+   "slug": "54-recap-deepseek",
+   "due": "2027-01-07T09:30:00-08:00",
+   "title": "DeepSeek in seven charts (recap)",
+   "recap": true,
+   "text": "DeepSeek in seven charts: a reported $250B IPO target, a revenue pace that doubled to $1B in a month after a price rise, a task that cost 2 cents in July, and a US vs China race closer than the money suggests.",
+   "tags": "#dataviz #deepseek #ai #china #ipo",
+   "alt": "Cover slide titled DeepSeek in seven charts, listing the series: 1. DeepSeek wants to go public at almost 5x its June price. 2. Even at $250B, DeepSeek would be worth an eighth of Anthropic. 3. DeepSeek raised its prices. Its revenue pace doubled in a month. 4. DeepSeek's IPO target is 250x its sales. Anthropic trades at 45x. 5. In July, the same AI task cost 2 cents on DeepSeek, $2.75 on Claude. 6. DeepSeek's R1 topped the App Store while four months behind. 7. The US had 23x China's private AI money, and a 39-point model lead.",
+   "music": "Confident minimal electronic, 110 to 120 BPM",
+   "carousel": [
+    "54-recap-deepseek-cover",
+    "47-deepseek-ipo-target",
+    "48-deepseek-vs-us-labs",
+    "49-deepseek-revenue-run-rate",
+    "50-deepseek-price-to-sales",
+    "51-deepseek-cost-per-task",
+    "52-deepseek-r1-lag",
+    "53-us-china-money-vs-models"
+   ],
+   "video": "54-recap-deepseek.mp4",
+   "note": "X gets the video; Instagram and Threads get the 8-image carousel (reuse each chart post alt text).",
+   "image": "https://raw.githubusercontent.com/harryz-code/insights/main/charts/2026-12/54-recap-deepseek-cover.jpg",
+   "ig_text": "DeepSeek in seven charts: a reported $250B IPO target, a revenue pace that doubled to $1B in a month after a price rise, a task that cost 2 cents in July, and a US vs China race closer than the money suggests.\n\n#dataviz #deepseek #ai #china #ipo"
+  }
+ ]
+}
